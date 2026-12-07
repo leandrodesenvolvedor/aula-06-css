@@ -1,0 +1,32 @@
+/*T*/
+:root {
+    --fonte-texto: 'Open Sans', "Trebuchet MS", sans-serif;
+    --fonte-titulo: 'Sora', 'Playfair Display', Georgia, serif;
+    --tamanho-fonte: 18px;
+    --altura-fonte: 1.6;
+}
+
+/*Configurações Gerais*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    font-size: var(--tamanho-fonte);
+    line-height: var(--altura-fonte);
+}
+
+h1, h2 {
+    font-family: var(--fonte-titulo);
+}
+
+.aviso-seguranca {
+    background-color: #ffcc00;
+    color: #000;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+}

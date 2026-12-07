@@ -1,0 +1,32 @@
+/*Google Fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&display=swap');
+/*Tipografia*/
+:root {
+    --cor-fundo: #2a2a2a;
+    --cor-texto: #fff;
+    --cor-destaque: #d4a017;
+    --fonte-alternativa: 'Roboto', "Trebuchet MS", sans-serif;
+    --fonte-titulo: 'Sora', "Trebuchet MS", sans-serif;
+}
+
+/*Configurações Gerais*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*Layout*/
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--fonte-principal);
+}
+
+h1, h2 {
+    color: var(--cor-destaque);
+    font-family: var(--fonte-titulo);
+}
+
+a:hover, a:focus {
+    colr: var(--cor-destaque);
+}

@@ -1,0 +1,31 @@
+/*Tipografia*/
+:root {
+    --cor-primaria: #7c4a1e;
+    --cor-fundo: #fdf6ec;
+    --cor-texto: #333;
+    --fonte-principal: 'Arial', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+header {
+    color: var(--cor-primaria);
+    color: #fff;
+}
+
+nav a:focus, nav a:hover {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    margin: 0 10px;
+}

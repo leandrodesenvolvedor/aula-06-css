@@ -1,0 +1,30 @@
+:root {
+    --cor-fundo-topo: #FF69B4;
+    --cor-fundo: #90EE90;
+    --fonte-principal: 'Arial', sans-serif;
+    --fonte-alternativa: 'Roboto', sans-serif;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    margin: 0;
+    padding: 0;
+}
+/** Ids **/
+#dia-das-maes {
+    background-color: var(--cor-fundo-topo);
+}
+/** Classes **/
+.destaque {
+    background-color: var(--cor-fundo);
+    font-weight: 700;
+}
+
+h1, h2 {
+    font-family: var(--fonte-alternativa);
+}
+
+/*lista*/
+li:nth-child(odd) {
+    background-color: #90ee90c5;
+}

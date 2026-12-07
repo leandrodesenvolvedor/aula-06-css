@@ -1,0 +1,29 @@
+/* CSS */
+#cursos a button.botao{
+ color: green;
+ border: 1px solid green;
+ border-radius: 5px;
+ padding: 10px 20px;
+}
+
+ /* This is a comment */
+
+ /*
+ #cursos a {
+    color:blue;
+ }
+
+ Primeiro erro acontece na especificidade, pois o seletor
+ não considerou que existe um botão e uma classe que é prioridade
+ porque é mais específica.
+
+ .matricula {
+ color: green;
+}
+a.botao {
+ color: purple;
+}
+
+Segundo erro, não a necessidade de adicionar a classe
+matricula e classe botao novamente.
+ */

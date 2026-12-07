@@ -1,0 +1,65 @@
+:root {
+    --cor-primaria: #9a3412;
+    --cor-fundo: #fff7ed;
+    /*Correção*/
+    --cor-destaque: #f97316;
+}
+
+body {
+    /*Aqui falta um ponto e vírgula
+ font-family: Arial, sans-serif
+ */
+
+    /*Correção*/
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+}
+
+--------------------------------------------------
+ h1 {
+    /*A propriedade colour não existe
+ colour: var(--cor-primaria);
+ O correto é color */
+    color: var(--cor-primaria);
+}
+
+-------------------------------------------------
+
+/*O seletor .header está errado, pois não existe
+essa classe.
+.header {
+ background-color: var(--cor-primaria);
+}
+ */
+/*Correção*/
+header {
+    background-color: var(--cor-primaria);
+}
+
+--------------------------------------------------
+ #cardapio p {
+    color: #333333;
+}
+
+
+-----------------------------------------------------------
+
+/*A classe .prato-do-dia está errada, pois não existe
+essa classe e também a declaração no css não passa por ela
+primeiro, vai direto para tag p isso é um erro de 
+especificidade, o correto é  .prato-do-dia p {
+    color: var(--cor-destaque);
+}
+*/
+-----------------------------------------------------------
+/*Correção*/
+/*A coreção está no html*/
+p.prato {
+    /*Correção*/
+
+    /*A variável --cor-destaque não está declarada, a 
+correção está nas configurações de tipografia dentro do
+:root no inicio da estilização */
+    color: var(--cor-destaque);
+    font-weight: 700;
+}
